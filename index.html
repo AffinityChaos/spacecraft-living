@@ -22,7 +22,7 @@
 <body>
 
 
-    <header class="w-full fixed top-0 left-0 right-0 px-5 md:px-8 lg:px-10 xl:px-16">
+    <header class="w-full fixed top-0 left-0 right-0 px-5 md:px-8 lg:px-10 xl:px-16 z-10">
         <div class="maximum-width mx-auto">
             <div class="flex justify-between py-6">
                 <div class="flex gap-1 cursor-pointer transition-all duration-200 origin-center z-20"
@@ -36,7 +36,7 @@
         </div>
     </header>
 
-    <div class="absolute z-5 top-0 navbar-hide w-full min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 xl:py-28 bg-[#121212]"
+    <div class="fixed z-5 top-0 navbar-hide w-full min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 xl:py-28 bg-[#121212]"
         id="navbar-popup">
         <div class="maximum-width mx-auto">
             <div class="grid md:grid-cols-2 items-center">
@@ -327,16 +327,18 @@
     <script>
         const hamburgerBtn = document.getElementById('hamburger-btn');
         const navbarPopup = document.getElementById('navbar-popup');
+        
 
         let isOpen = false;
 
         hamburgerBtn.addEventListener('click', () => {
             hamburgerBtn.classList.toggle('-rotate-90');
             hamburgerBtn.classList.toggle('menu-open');
-
+            
             if (!isOpen) {
                 navbarPopup.classList.remove('navbar-hide');
                 navbarPopup.classList.add('navbar-show');
+                header.classList.remove('bg-white'); // prevent scroll bg clash
             } else {
                 navbarPopup.classList.remove('navbar-show');
                 navbarPopup.classList.add('navbar-hide');

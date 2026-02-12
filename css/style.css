@@ -203,9 +203,6 @@
   }
 }
 @layer utilities {
-  .absolute {
-    position: absolute;
-  }
   .fixed {
     position: fixed;
   }
@@ -220,6 +217,9 @@
   }
   .z-5 {
     z-index: 5;
+  }
+  .z-10 {
+    z-index: 10;
   }
   .z-20 {
     z-index: 20;
@@ -403,9 +403,6 @@
   }
   .bg-\[\#E0E3CC\] {
     background-color: #E0E3CC;
-  }
-  .bg-transparent {
-    background-color: transparent;
   }
   .bg-white {
     background-color: var(--color-white);
