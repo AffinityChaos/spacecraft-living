@@ -4,8 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aarav Internaltional </title>
-
+    <title>Aarav International </title>
     <link rel="preload" href="./css/fonts/DMSans_18pt-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -218,37 +217,40 @@
                     </div>
                 </section>
                 <section data-horizontal="wrapper">
-                
+
                     <div data-horizontal="track">
                         <section data-panel="1"
                             class=" min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 py-12 md:py-14 xl:py-20 2xl:py-24  border-t border-gray-300/30 bg-[#FFFAF0]">
                             <div class="maximum-width mx-auto h-full">
                                 <div class="flex flex-col justify-center items-center text-center mt-28">
                                     <h2 class="text-9xl">Distinctive Design Aesthetics</h2>
-                
+
                                 </div>
                             </div>
-                
+
                         </section>
                         <section data-panel="2"
                             class="min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 py-12 md:py-14 xl:py-20 2xl:px-24 border-t border-gray-300/30 bg-[#F3ECEC]">
                             <div class="maximum-width mx-auto">
                                 <div class="grid lg:grid-cols-2 items-center">
-                
+
                                     <div>
-                                        <small class="inline-flex uppercase font-bold mb-4 text-xl">Why Choose Us</small>
+                                        <small class="inline-flex uppercase font-bold mb-4 text-xl">Why Choose
+                                            Us</small>
                                         <h2 class="text-8xl font-bold max-w-sm">One Stop Solution</h2>
                                         <div class="pl-40 mt-16">
                                             <p class="max-w-sm font-light">A premier design and procurement conglomerate
                                                 dedicated to
                                                 luxury
-                                                interiors, exteriors, and modular solutions. With offices in Shanghai, Foshan,
+                                                interiors, exteriors, and modular solutions. With offices in Shanghai,
+                                                Foshan,
                                                 and New
-                                                Delhi, we serve elite hospitality, residential, and commercial projects across
+                                                Delhi, we serve elite hospitality, residential, and commercial projects
+                                                across
                                                 six
                                                 continents.</p>
-                
-                
+
+
                                         </div>
                                     </div>
                                     <div>
@@ -258,7 +260,7 @@
                                                 <div class="">
                                                     <img src="" alt="" class="w-full h-full">
                                                 </div>
-                
+
                                             </div>
                                             <div>
                                                 <h3 class="text-xl font-bold uppercase mb-2">Design</h3>
@@ -273,7 +275,7 @@
                                                 <div class="">
                                                     <img src="" alt="" class="w-full h-full">
                                                 </div>
-                
+
                                             </div>
                                             <div>
                                                 <h3 class="text-xl font-bold uppercase mb-2">Procurement</h3>
@@ -288,7 +290,7 @@
                                                 <div class="">
                                                     <img src="" alt="" class="w-full h-full">
                                                 </div>
-                
+
                                             </div>
                                             <div>
                                                 <h3 class="text-xl font-bold uppercase mb-2">Delivery</h3>
@@ -353,12 +355,12 @@
                                     </div>
                                 </div>
                             </div>
-                
+
                         </section>
                     </div>
                 </section>
 
-                
+
 
 
                 <section
@@ -585,14 +587,14 @@
     </script>
 
     <script>
-  const header = document.querySelector('header');
+        const header = document.querySelector('header');
 
-  ScrollTrigger.create({
-    start: 100,
-    onEnter: () => header.classList.add(''),
-    onLeaveBack: () => header.classList.remove('bg-white')
-  });
-</script>
+        ScrollTrigger.create({
+            start: 100,
+            onEnter: () => header.classList.add(''),
+            onLeaveBack: () => header.classList.remove('bg-white')
+        });
+    </script>
 
     <script>
         gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText);
@@ -604,34 +606,31 @@
             effects: true
         });
     </script>
-<script>
-  let mm = gsap.matchMedia();
+    <script>
+        let mm = gsap.matchMedia();
 
-mm.add("(min-width: 1024px)", () => {
-    const track = document.querySelector('[data-horizontal="track"]');
-    const wrapper = document.querySelector('[data-horizontal="wrapper"]');
+        mm.add("(min-width: 1024px)", () => {
+            const track = document.querySelector('[data-horizontal="track"]');
+            const wrapper = document.querySelector('[data-horizontal="wrapper"]');
 
-    gsap.to(track, {
-        x: () => -(track.scrollWidth - window.innerWidth),
-        ease: "none",
-        scrollTrigger: {
-            trigger: wrapper,
-            pin: true,
-            scrub: 1,
-            start: "top top",
-            end: () => "+=" + track.scrollWidth,
-            invalidateOnRefresh: true,
-        }
-    });
+            gsap.to(track, {
+                x: () => -(track.scrollWidth - window.innerWidth),
+                ease: "none",
+                scrollTrigger: {
+                    trigger: wrapper,
+                    pin: true,
+                    scrub: 1,
+                    start: "top top",
+                    end: () => "+=" + track.scrollWidth,
+                    invalidateOnRefresh: true,
+                }
+            });
 
-    return () => { 
-        gsap.set(track, { clearProps: "all" });
-    };
-});
-
-// For mobile/tablet (under 1024px), the browser will simply 
-// ignore the GSAP code above and treat the sections as standard vertical blocks.
-</script>
+            return () => {
+                gsap.set(track, { clearProps: "all" });
+            };
+        });
+    </script>
 
 
 </body>
