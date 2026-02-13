@@ -23,6 +23,13 @@
   }
 }
 
+#smooth-wrapper {
+  overflow: hidden;
+}
+
+#smooth-content {
+  will-change: transform;
+}
 
 .contact-link {
   position: relative;
@@ -90,4 +97,33 @@
 }
 .collection-swiper .swiper-wrapper {
     transition-timing-function: linear !important;
+}
+
+
+/* Mobile First: Stack vertically */
+[data-horizontal="track"] {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+[data-panel] {
+    width: 100%;
+    min-height: 100vh; /* Allow content to grow if it's long */
+    height: auto; 
+}
+
+/* Desktop: Horizontal layout */
+@media (min-width: 1024px) {
+    [data-horizontal="track"] {
+        flex-direction: row;
+        width: max-content;
+        flex-wrap: nowrap;
+    }
+
+    [data-panel] {
+        width: 100vw;
+        height: 100vh;
+        flex-shrink: 0;
+    }
 }
