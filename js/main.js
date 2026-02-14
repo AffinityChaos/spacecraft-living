@@ -2,7 +2,7 @@ gsap.registerPlugin(ScrollTrigger, ScrollSmoother, SplitText);
 
 const hamburgerBtn = document.getElementById('hamburger-btn');
 const navbarPopup = document.getElementById('navbar-popup');
-
+const header = document.querySelector('header');
 
 let isOpen = false;
 
@@ -18,7 +18,7 @@ hamburgerBtn.addEventListener('click', () => {
         navbarPopup.classList.remove('navbar-show');
         navbarPopup.classList.add('navbar-hide');
     }
-
+    console.log(isOpen);
     isOpen = !isOpen;
 });
 
