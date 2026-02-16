@@ -109,7 +109,7 @@
 
 [data-panel] {
     width: 100%;
-    min-height: 100vh; /* Allow content to grow if it's long */
+    min-height: 100vh;
     height: auto; 
 }
 
