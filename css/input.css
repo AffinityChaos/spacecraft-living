@@ -115,6 +115,9 @@
 
 /* Desktop: Horizontal layout */
 @media (min-width: 1024px) {
+    [data-horizontal="wrapper"]{
+        overflow: hidden;
+    }
     [data-horizontal="track"] {
         flex-direction: row;
         width: max-content;
