@@ -127,7 +127,7 @@
                         </h2>
                         <div class="pl-40 mt-16">
                             <p class="max-w-sm mb-2" data-animation="para">For over two decades, JCR Group has been a leader in transforming spaces with exceptional craftsmanship. Through JCR Interio, we offer bespoke interior solutions that blend style and functionality. <br>JCR Marbles brings luxury to your home with exotic Italian and rare marbles, while JCR Homes provides complete turnkey execution to bring your dream home to life.<br> We ensure seamless, high-quality execution across every project, making your vision a reality</p>
-                            <div class="ml-5">
+                            <div class="ml-5" data-animation="list">
                                 <ul class="list-disc">
                                     <li>Decades of Expertise </li>
                                     <li>Customized Solutions </li>
@@ -650,6 +650,7 @@
             const title = section.querySelector('[data-animation="title"]');
             const subtitle = section.querySelector('[data-animation="subtitle"]');
             const para = section.querySelector('[data-animation="para"]');
+            const listItems = section.querySelectorAll('[data-animation="list"] li');
             const cta = section.querySelector('[data-animation="cta-btn"]');
             const imgContainer = section.querySelector('.aspect-4\\/6');
 
@@ -698,12 +699,21 @@
                     duration: 1,
                     ease: "power3.out"
                 }, "-=0.8")
+                .from(listItems, {
+                    opacity: 0,
+                    y: 25,
+                    scale: 0.95,
+                    duration: 0.6,
+                    stagger: 0.12,
+                    ease: "expo.out"
+                })
                 .from(cta, {
                     scale: 0,
                     duration: 1.2,
                     ease: "bounce.out" // Your requested bounce effect
                 }, "-=0.5");
         };
+        
         const initIconsSection = () => {
             const section = document.querySelector('[data-gsap-section="icons"]');
             if (!section) return;
