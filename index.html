@@ -126,19 +126,15 @@
                             Timeless Masterpieces
                         </h2>
                         <div class="pl-40 mt-16">
-                            <p class="max-w-sm mb-2" data-animation="para">JCR Group brings together world-class materials, bespoke interiors, and thoughtfully crafted homes  shaping spaces that elevate everyday living. <br>
-                            We collaborate with globally renowned brands and suppliers to deliver the finest materials, systems, and finishes.</p>
-                            <div class="mt-12">
-                                <a href="" data-animation="cta-btn"
-                                    class="h-48 w-48 flex justify-center  gap-2 items-center rounded-full border border-gray-200/30 overflow-hidden relative dir-button group">
-                                    <span class="btn-fill absolute inset-0 bg-white scale-0 rounded-full -z-10"></span>
-                                    <span class="relative z-10 group-hover:text-black transition-colors duration-300">
-                                        Explore Our Brands
-                                    </span><i
-                                        class="fa-solid fa-arrow-right -rotate-45 relative z-10 group-hover:text-black transition-colors duration-300"></i>
-                                </a>
+                            <p class="max-w-sm mb-2" data-animation="para">For over two decades, JCR Group has been a leader in transforming spaces with exceptional craftsmanship. Through JCR Interio, we offer bespoke interior solutions that blend style and functionality. <br>JCR Marbles brings luxury to your home with exotic Italian and rare marbles, while JCR Homes provides complete turnkey execution to bring your dream home to life.<br> We ensure seamless, high-quality execution across every project, making your vision a reality</p>
+                            <div class="ml-5">
+                                <ul class="list-disc">
+                                    <li>Decades of Expertise </li>
+                                    <li>Customized Solutions </li>
+                                    <li>Luxury and Quality </li>
+                                    <li>End-to-End Project Management </li>
+                                </ul>
                             </div>
-
                         </div>
                     </div>
                 </div>
@@ -150,7 +146,7 @@
             data-gsap-section="partners">
             <div class="maximum-width mx-auto">
                 <div>
-                    <h2 class="text-5xl font-medium uppercase" data-animation="title">Our Brands</h2>
+                    <h2 class="text-5xl font-medium uppercase" data-animation="title">Our Vertical</h2>
                     <p></p>
                 </div>
                 <div class="grid lg:grid-cols-3 gap-8 mt-12">
@@ -204,8 +200,9 @@
             data-gsap-section="icons">
             <div class="maxium-width mx-auto text-white/80">
                 <div class="text-center">
-                    <h2 class="font-bold text-5xl mb-3" data-animation="anim-title">JCR Marbles</h2>
-                    <p class="max-w-xl mx-auto text-base" data-animation="anim-subtitle">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eaque ipsa, minima magni debitis quod consequuntur?</p>
+                    <small class="inline-flex uppercase font-bold mb-4 text-center" data-animation="title">JCR Marbles</small>
+                    <h2 class="font-bold text-5xl mb-3" data-animation="anim-title">Elevating Spaces with Luxury</h2>
+                    <p class="max-w-4xl mx-auto text-base" data-animation="anim-subtitle">At JCR Marbles, we offer a curated selection of exotic Italian and rare marbles that bring timeless elegance and sophistication to any space. With over 25 years of expertise, our marbles are carefully sourced to enhance the beauty and value of your home or project, making every surface a statement of luxury.</p>
                 </div>
 
                 <div class="grid lg:grid-cols-3 gap-4 lg:gap-8 mt-12">
@@ -387,9 +384,12 @@
         <section
             class="w-full min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 py-12 md:py-14 xl:py-20 2xl:py-24  border-t border-gray-300">
             <div class="maximum-width mx-auto">
-                <div class="flex justify-between items-start">
-                    <h2 class="text-5xl font-bold uppercase">Featured Materials & Surfaces</h2>
-                    <p class=" max-w-lg">Explore a curated selection of premium marbles, stones, tiles, and surface solutions sourced from leading quarries and global brands.</p>
+                <div class="flex justify-between items-end">
+                    <div>
+                        <small class="flex uppercase font-bold mb-4" data-animation="title">JCR Interio</small>
+                        <h2 class="text-5xl font-bold uppercase">Redefining Interior Excellence</h2>
+                    </div>
+                    <p class=" max-w-lg">With a legacy of over 30 years, our expert team crafts spaces that seamlessly blend aesthetics, practicality, and top-tier craftsmanship, ensuring every project stands out in its uniqueness and quality</p>
                 </div>
                 <div class="mt-24">
                     <div class="swiper collection-swiper">
@@ -455,9 +455,9 @@
             class="w-full px-5 md:px-8 lg:px-10 xl:px-16 py-12 md:py-14 xl:py-20 2xl:px-24 border-t border-gray-300/30"
             data-gsap-section="blogs">
             <div class="maximum-width mx-auto">
-                <div class="flex justify-between items-start">
-                    <h2 class="text-5xl font-bold uppercase" data-animation="title">Crafted with Vision</h2>
-                    <p class="max-w-lg" data-animation="subtitle">A signature JCR project that reflects our integrated approach materials, interiors, and execution working seamlessly together.</p>
+                <div class="flex justify-between items-end">
+                    <h2 class="text-5xl font-bold uppercase" data-animation="title">Your One-Stop Solution for Dream Spaces.</h2>
+                    <p class="max-w-lg" data-animation="subtitle">Our project showcases the true essence of JCR Group’s expertise, offering a seamless experience from start to finish. From exquisite Italian flooring to stunning interiors and complete turnkey solutions, we handle every detail with precision. With JCR Group,</p>
                 </div>
                 <div class="grid lg:grid-cols-12 gap-1.5 mt-24">
                     <div class="col-span-4">
@@ -810,7 +810,7 @@
 
             // 1. Split text for the 3D effect
             const splitTitle = new SplitText(title, { type: "lines" });
-            const splitSubtitle = new SplitText(subtitle, { type: "lines" });
+            const splitSubtitle = new SplitText(subtitle, { type: "lines,words" });
 
             const tl = gsap.timeline({
                 scrollTrigger: {
@@ -863,7 +863,11 @@
             initBlogsSection();
         };
 
-        document.addEventListener("DOMContentLoaded", setupAnimations);
+        document.addEventListener("DOMContentLoaded",
+                document.fonts.ready.then(() => {
+                    setupAnimations();
+                })
+        );
     </script>
 
 </body>
