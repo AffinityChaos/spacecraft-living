@@ -98,6 +98,9 @@
 .collection-swiper .swiper-wrapper {
     transition-timing-function: linear !important;
 }
+.site-swiper .swiper-wrapper{
+    transition-timing-function: linear !important;
+}
 
 
 /* Mobile First: Stack vertically */
