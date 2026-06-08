@@ -20,6 +20,7 @@
     <link rel="shortcut icon" href="/assets/jcr-group/favicon/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/jcr-group/favicon/apple-touch-icon.png" />
     <link rel="manifest" href="/assets/jcr-group/favicon/site.webmanifest" />
+    <link rel="preload" as="image" href="./assets/jcr-group/images/living.webp" fetchpriority="high">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -129,7 +130,7 @@
                 <div class="grid lg:grid-cols-3 gap-8 mt-12">
                     <div>
                         <div class="aspect-4/5 overflow-hidden" data-animation="card">
-                            <img src="./assets/jcr-group/images/jcr-marble.jpg" alt="" class="w-full h-full object-fit">
+                            <img src="./assets/jcr-group/images/jcr-marble.webp" alt="" class="w-full h-full object-fit">
                             <div class="absolute top-4 right-4">
                                 <img src="./assets/jcr-group/logo/jcr-marbles.webp" alt="" class="w-16 object-contain">
                             </div>
@@ -206,7 +207,7 @@
                     </div>
                     <div class="col-span-12 lg:col-span-6">
                         <div class="aspect-3/2 overflow-hidden">
-                            <img src="./assets/jcr-group/images/kitchen.webp" alt="" class="">
+                            <img src="./assets/jcr-group/images/kitchen.webp" alt="" loading="lazy">
                         </div>
                         <div>
                             <p data-animation="para" class="leading-7 text-[17px] font-light">JCR Marbles brings luxury to your
@@ -237,7 +238,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-7/6 xl:aspect-5/4">
                                         <img src="./assets/jcr-group/images/kitchen.webp" alt=""
-                                            class="w-full h-full object-cover">
+                                            class="w-full h-full object-cover" loading="lazy">
                                     </div>
                                     <div class="text-center p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold">Modular Kitchen</h3>
@@ -248,7 +249,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-7/6 xl:aspect-5/4">
                                         <img src="./assets/jcr-group/images/wardrobe.webp" alt=""
-                                            class="w-full h-full object-cover">
+                                            class="w-full h-full object-cover" loading="lazy">
                                     </div>
                                     <div class="text-center p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold">Modular Wardrobe</h3>
@@ -259,7 +260,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-7/6 xl:aspect-5/4">
                                         <img src="./assets/jcr-group/images/bar-unit.webp" alt=""
-                                            class="w-full h-full object-cover">
+                                            class="w-full h-full object-cover" loading="lazy">
                                     </div>
                                     <div class="text-center p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold">Bar Unit</h3>
@@ -270,7 +271,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-7/6 xl:aspect-5/4">
                                         <img src="./assets/jcr-group/images/tv-unit.webp" alt=""
-                                            class="w-full h-full object-cover">
+                                            class="w-full h-full object-cover" loading="lazy">
                                     </div>
                                     <div class="text-center p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold">TV Unit</h3>
@@ -281,7 +282,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-7/6 xl:aspect-5/4">
                                         <img src="./assets/jcr-group/images/vanity.webp" alt=""
-                                            class="w-full h-full object-fill">
+                                            class="w-full h-full object-fill" loading="lazy">
                                     </div>
                                     <div class="text-center p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold">Vanity</h3>
@@ -473,7 +474,7 @@
                         <div>
                             <div class="aspect-4/4">
                                 <img src="https://jcrmarbles.com/wp-content/uploads/2024/07/grey-flurry.webp" alt=""
-                                    class="w-full h-full object-cover">
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                             <h4 class="text-xl font-bold uppercase px-2 mt-2">Marbles</h4>
                         </div>
@@ -482,7 +483,7 @@
                         <div>
                             <div class="aspect-4/4">
                                 <img src="https://jcrmarbles.com/wp-content/uploads/2024/07/smoky-quartz.webp" alt=""
-                                    class="w-full h-full object-cover">
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                             <h4 class="text-xl font-bold uppercase px-2 mt-2">Semi-precious Stone</h4>
                         </div>
@@ -491,7 +492,7 @@
                         <div>
                             <div class="aspect-4/4">
                                 <img src="https://jcrmarbles.com/wp-content/uploads/2024/07/steel-grey-granite.webp"
-                                    alt="" class="w-full h-full object-cover">
+                                    alt="" class="w-full h-full object-cover" loading="lazy">
                             </div>
                             <h4 class="text-xl font-bold uppercase px-2 mt-2">Granites</h4>
                         </div>
@@ -517,7 +518,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/jcr-group-head.webp" alt=""
-                                            class="w-full h-full object-cover">
+                                            class="w-full h-full object-cover" loading="lazy">
                                     </div>
                                     <div class=" p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold whitespace-nowrap">JCR Group Head Office</h3>
@@ -529,7 +530,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/jcr-interio-factory.webp" alt=""
-                                            class="w-full h-full object-cover">
+                                            class="w-full h-full object-cover" loading="lazy">
                                     </div>
                                     <div class=" p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold whitespace-nowrap">JCR Interio Factory</h3>
@@ -542,7 +543,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/jcr-marble-rajasthan.webp" alt=""
-                                            class="w-full h-full object-cover">
+                                            class="w-full h-full object-cover" loading="lazy">
                                     </div>
                                     <div class="p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold whitespace-nowrap">JCR Marbles Factory</h3>
@@ -554,7 +555,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/jcr-marble-showroom.webp" alt=""
-                                            class="w-full h-full object-cover">
+                                            class="w-full h-full object-cover" loading="lazy">
                                     </div>
                                     <div class="p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold whitespace-nowrap">JCR Marbles Showroom</h3>
@@ -566,7 +567,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/warhouse1.webp" alt=""
-                                            class="w-full h-full object-fill">
+                                            class="w-full h-full object-fill" loading="lazy">
                                     </div>
                                     <div class="p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold whitespace-nowrap">JCR Marbles Warehouse I</h3>
@@ -578,7 +579,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/warhouse2.webp" alt=""
-                                            class="w-full h-full object-fill">
+                                            class="w-full h-full object-fill" loading="lazy">
                                     </div>
                                     <div class="p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold whitespace-nowrap">JCR Marbles Warehouse II</h3>
@@ -590,7 +591,7 @@
                                 <div>
                                     <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/warhouse3.webp" alt=""
-                                            class="w-full h-full object-fill">
+                                            class="w-full h-full object-fill" loading="lazy">
                                     </div>
                                     <div class="p-4">
                                         <h3 class="uppercase text-xl mb-1 font-bold whitespace-nowrap">JCR Marbles Warehouse III</h3>
@@ -716,32 +717,32 @@
                     <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
-                                <img src="./assets/jcr-group/images/project/7.jpg" alt=""
-                                    class="w-full h-full object-cover">
+                                <img src="./assets/jcr-group/images/project/7.webp" alt=""
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                         </div>
                     </div>
                     <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
-                                <img src="./assets/jcr-group/images/project/11.jpg" alt=""
-                                    class="w-full h-full object-cover">
+                                <img src="./assets/jcr-group/images/project/11.webp" alt=""
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                         </div>
                     </div>
                     <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
-                                <img src="./assets/jcr-group/images/project/8.jpg" alt=""
-                                    class="w-full h-full object-cover">
+                                <img src="./assets/jcr-group/images/project/8.webp" alt=""
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                         </div>
                     </div>
                     <div class="col-span-6 lg:col-span-3">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4 lg:aspect-4/5">
-                                <img src="./assets/jcr-group/images/project/3.jpg" alt=""
-                                    class="w-full h-full object-cover">
+                                <img src="./assets/jcr-group/images/project/3.webp" alt=""
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
 
                         </div>
@@ -749,48 +750,48 @@
                     <div class="col-span-6 lg:col-span-3">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4 lg:aspect-4/5">
-                                <img src="./assets/jcr-group/images/project/4.jpg" alt=""
-                                    class="w-full h-full object-cover">
+                                <img src="./assets/jcr-group/images/project/4.webp" alt=""
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                         </div>
                     </div>
                     <div class="col-span-6 lg:col-span-3">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/5">
-                                <img src="./assets/jcr-group/images/project/5.jpg" alt=""
-                                    class="w-full h-full object-cover">
+                                <img src="./assets/jcr-group/images/project/5.webp" alt=""
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                         </div>
                     </div>
                     <div class="col-span-6 lg:col-span-3">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/5">
-                                <img src="./assets/jcr-group/images/project/6.jpg" alt=""
-                                    class="w-full h-full object-cover">
+                                <img src="./assets/jcr-group/images/project/6.webp" alt=""
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                         </div>
                     </div>
                     <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
-                                <img src="./assets/jcr-group/images/project/1.jpg" alt=""
-                                    class="w-full h-full object-cover">
+                                <img src="./assets/jcr-group/images/project/1.webp" alt=""
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                         </div>
                     </div>
                     <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
-                                <img src="./assets/jcr-group/images/project/10.jpg" alt=""
-                                    class="w-full h-full object-cover">
+                                <img src="./assets/jcr-group/images/project/10.webp" alt=""
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                         </div>
                     </div>
                     <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
-                                <img src="./assets/jcr-group/images/project/3.jpg" alt=""
-                                    class="w-full h-full object-cover">
+                                <img src="./assets/jcr-group/images/project/3.webp" alt=""
+                                    class="w-full h-full object-cover" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -920,251 +921,10 @@
     <script src="./js/ScrollSmoother.min.js"></script>
     <script src="./js/SplitText.min.js"></script>
     <script src="./js/main.js"></script>
-    <script src="./js/cursor.js"></script>
-    <script src="./js/horizontal-scroll.js"></script>
+    <script src="./js/cursor.js" defer></script>
+    <script src="./js/horizontal-scroll.js" defer></script>
+    <script src="./js/animation.js" defer></script>
 
-    <script>
-        const initAboutSection = () => {
-            const section = document.querySelector('[data-gsap-section="about"]');
-            if (!section) return;
-
-            const title = section.querySelector('[data-animation="title"]');
-            const subtitle = section.querySelector('[data-animation="subtitle"]');
-            const para = section.querySelector('[data-animation="para"]');
-            const listItems = section.querySelectorAll('[data-animation="list"] li');
-            const cta = section.querySelector('[data-animation="cta-btn"]');
-            const imgContainer = section.querySelector('.aspect-4\\/6');
-
-            // 1. Split Text
-            const splitTitle = new SplitText(title, { type: "lines" });
-            const splitSubtitle = new SplitText(subtitle, { type: "lines" });
-            const splitPara = new SplitText(para, { type: "lines" });
-
-            // 2. Perspective for depth
-            gsap.set([subtitle, para], { perspective: 1000 });
-
-            const tl = gsap.timeline({
-                scrollTrigger: {
-                    trigger: section,
-                    start: "top 70%",
-                    toggleActions: "play none none reverse"
-                }
-            });
-
-            tl.from(splitTitle.lines, {
-                duration: 0.2,
-                opacity: 0,
-                rotationX: -90,
-                transformOrigin: "50% 0% -100",
-                stagger: 0.15,
-                ease: "expo.out"
-            })
-                .from(imgContainer, {
-                    clipPath: "inset(0% 0% 100% 0%)", // Reveals from bottom to top
-                    duration: 1.5,
-                    ease: "power4.inOut"
-                })
-                .from(splitSubtitle.lines, {
-                    rotationX: -90,
-                    opacity: 0,
-                    transformOrigin: "50% 0% -100",
-                    stagger: 0.1,
-                    duration: 1.2,
-                    ease: "expo.out"
-                }, "-=1") // Starts during the image reveal
-                .from(splitPara.lines, {
-                    rotationX: -80,
-                    opacity: 0,
-                    transformOrigin: "50% 0% -50",
-                    stagger: 0.08,
-                    duration: 1,
-                    ease: "power3.out"
-                }, "-=0.8")
-                .from(listItems, {
-                    opacity: 0,
-                    y: 25,
-                    scale: 0.95,
-                    duration: 0.6,
-                    stagger: 0.12,
-                    ease: "expo.out"
-                })
-                .from(cta, {
-                    scale: 0,
-                    duration: 1.2,
-                    ease: "bounce.out" // Your requested bounce effect
-                }, "-=0.5");
-        };
-
-        const initIconsSection = () => {
-            const section = document.querySelector('[data-gsap-section="icons"]');
-            if (!section) return;
-
-            const title = section.querySelector('[data-animation="anim-title"]');
-            const subtitle = section.querySelector('[data-animation="anim-subtitle"]');
-            const cards = section.querySelectorAll('[data-animation="anim-card"]');
-
-            // 1. Initialize SplitText once
-            const titleSplit = new SplitText(title, { type: "lines" });
-            const subtitleSplit = new SplitText(subtitle, { type: "lines" });
-
-            // 2. Set Perspective on the container of the lines
-            gsap.set([title, subtitle], { perspective: 400 });
-
-            const tl = gsap.timeline({
-                scrollTrigger: {
-                    trigger: section,
-                    start: "top 80%",
-                    toggleActions: "play none none reverse"
-                }
-            });
-
-            // 3. The Parallel-to-Perpendicular Flip
-            tl.from(titleSplit.lines, {
-                duration: 1.2,
-                opacity: 0,
-                rotationX: -90,                  // Move it down slightly as it flips up
-                transformOrigin: "50% 0% -100", // Pivot from the top, recessed 100px in Z-space
-                force3D: true,
-                stagger: 0.15,
-                ease: "expo.out"           // High energy start, smooth finish
-            })
-                .from(subtitleSplit.lines, {
-                    duration: 1,
-                    opacity: 0,
-                    rotationX: -80,
-                    transformOrigin: "50% 0% -50",
-                    force3D: true,
-                    stagger: 0.1,
-                    ease: "power3.out"
-                }, "-=0.8")
-                .from(cards, {
-                    duration: 0.8,
-                    opacity: 0,
-                    y: 30,
-                    stagger: 0.1,
-                    ease: "power2.out"
-                }, "-=0.6");
-        };
-        const initPartnersSection = () => {
-            const section = document.querySelector('[data-gsap-section="partners"]');
-            if (!section) return;
-
-            const title = section.querySelector('[data-animation="title"]');
-            const cards = section.querySelectorAll('[data-animation="card"]');
-            // Selecting the text content below each image
-            const cardContent = section.querySelectorAll('.flex.flex-col');
-
-            // 1. Split Title
-            const splitTitle = new SplitText(title, { type: "lines" });
-            gsap.set(title, { perspective: 1000 });
-
-            const tl = gsap.timeline({
-                scrollTrigger: {
-                    trigger: section,
-                    start: "top 75%",
-                    toggleActions: "play none none reverse"
-                }
-            });
-
-            // 2. Animation Sequence
-            tl.from(splitTitle.lines, {
-                rotationX: -90,
-                opacity: 0,
-                transformOrigin: "50% 0% -100",
-                duration: 1.2,
-                stagger: 0.1,
-                ease: "expo.out"
-            })
-                .from(cards, {
-                    x: 100,
-                    opacity: 0,
-                    scale: 0.9,
-                    duration: 1,
-                    stagger: 0.2,
-                    ease: "power4.out"
-                }, "-=0.8")
-                .from(cardContent, {
-                    x: 20,
-                    opacity: 0,
-                    duration: 0.8,
-                    stagger: 0.2, // Matches the timing of the cards
-                    ease: "power2.out"
-                }, "-=0.7");
-        };
-        const initBlogsSection = () => {
-            const section = document.querySelector('[data-gsap-section="blogs"]');
-            if (!section) return;
-
-            const title = section.querySelector('[data-animation="title"]');
-            const subtitle = section.querySelector('[data-animation="subtitle"]');
-            const blogCards = section.querySelectorAll('[data-animation="blog-card"]');
-
-            // 1. Split text for the 3D effect
-            const splitTitle = new SplitText(title, { type: "lines" });
-            const splitSubtitle = new SplitText(subtitle, { type: "lines,words" });
-
-            const tl = gsap.timeline({
-                scrollTrigger: {
-                    trigger: section,
-                    start: "top 75%",
-                    toggleActions: "play none none reverse"
-                }
-            });
-
-            // 2. Setup 3D space
-            gsap.set([title, subtitle], { perspective: 1000 });
-
-            // 3. Animation Sequence
-            tl.from(splitTitle.lines, {
-                duration: 1.2,
-                opacity: 0,
-                rotationX: -90,                  // Move it down slightly as it flips up
-                transformOrigin: "50% 0% -100", // Pivot from the top, recessed 100px in Z-space
-                force3D: true,
-                stagger: 0.15,
-                ease: "expo.out"           // High energy start, smooth finish
-            })
-                .from(splitSubtitle.lines, {
-                    duration: 1,
-                    opacity: 0,
-                    rotationX: -80,
-                    transformOrigin: "50% 0% -50",
-                    force3D: true,
-                    stagger: 0.1,
-                    ease: "power3.out"
-                }, "-=0.8")
-                .from(blogCards, {
-                    x: 100,
-                    opacity: 0,
-                    duration: 1.2,
-                    ease: "power4.out",
-                    stagger: 0.2
-                }, "-=0.8")
-                // Target images inside cards for a subtle zoom-in
-                .from(section.querySelectorAll('[data-animation="blog-card"] img'), {
-                    scale: 1.4,
-                    duration: 1.5,
-                    ease: "expo.out"
-                }, "-=1.2");
-        };
-        const setupAnimations = () => {
-            initIconsSection();
-            initAboutSection();
-            initPartnersSection();
-            initBlogsSection();
-        };
-
-        document.addEventListener("DOMContentLoaded",
-            document.fonts.ready.then(() => {
-                setupAnimations();
-            })
-        );
-        document.addEventListener("resize", () => {
-            document.fonts.ready.then(() => {
-                setupAnimations();
-            })
-        });
-    </script>
 
 </body>
 
