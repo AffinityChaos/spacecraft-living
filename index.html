@@ -48,14 +48,14 @@
     <div class="fixed z-5 top-0 navbar-hide w-full min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 xl:py-28 bg-[#121212]"
         id="navbar-popup">
         <div class="maximum-width mx-auto">
-            <div class="absolute top-2 right-20 z-20 cursor-pointer" id="Logo">
+            <div class="absolute top-2 right-8 xl:right-20 z-20 cursor-pointer" id="Logo">
                 <a href="">
                     <img src="./assets/jcr-group/logo/jcr-group-logo.webp" alt=""
                         class="w-40 object-contain drop-shadow-[0_12px_24px_rgba(0,0,0,0.35)]">
                 </a>
             </div>
             <div class="grid md:grid-cols-2 items-center">
-                <div>
+                <div class="mb-12 md:mb-0">
                     <div class="overflow-hidden h-80 mb-2">
                         <img src="./assets/image/nav-bar.webp" alt=""
                             class="w-full h-full object-cover object-bottom-left">
@@ -64,15 +64,15 @@
                         consectetur adipisicing elit. Neque rem iure, earum voluptatem est quo totam laborum
                         voluptatibus accusantium maxime.</p>
                 </div>
-                <div class="px-16">
-                    <nav class="flex flex-col">
-                        <a href="#!" class="text-6xl text-white font-extralight">JCR Homes</a>
-                        <a href="#!" class="text-6xl text-white font-extralight">JCR Interio</a>
-                        <a href="#!" class="text-6xl text-white font-extralight">JCR Marbles</a>
+                <div class="lg:px-16">
+                    <nav class="flex flex-col gap-3">
+                        <a href="#!" class="text-4xl lg:text-6xl text-white font-extralight">JCR Homes</a>
+                        <a href="#!" class="text-4xl lg:text-6xl text-white font-extralight">JCR Interio</a>
+                        <a href="#!" class="text-4xl lg:text-6xl text-white font-extralight">JCR Marbles</a>
                     </nav>
                 </div>
             </div>
-            <div class="grid md:grid-cols-2 items-start mt-12">
+            <div class="grid md:grid-cols-2 items-start mt-12 pb-8">
                 <div>
                     <h4 class="text-xl uppercase text-white mb-2">Contact Us</h4>
                     <ul class="space-y-1">
@@ -100,7 +100,7 @@
 
                     </div>
                 </div>
-                <div class="px-16">
+                <div class="px-16 hidden lg:block">
                     <h4 class="text-xl uppercase text-white mb-2">Sign up to our newletter</h4>
                     <p class="text-white/90 font-extralight text-base tracking-wide">Lorem ipsum dolor sit amet
                         consectetur.</p>
@@ -180,21 +180,21 @@
         <section
             class="w-full px-5 md:px-8 lg:px-10 xl:px-20 py-12 md:py-14 xl:py-20 2xl:py-24 bg-[#121212] border-t border-gray-300/30 text-white">
             <div class="maximum-width mx-auto">
-                <div class="grid grid-cols-12 gap-20">
-                    <div class="lg:col-span-6">
+                <div class="grid grid-cols-12 gap-8 lg:gap-20">
+                    <div class="col-span-12 lg:col-span-6">
                         <small class="flex uppercase font-bold mb-5" data-animation="title">Who We
                             are</small>
-                        <h2 class="text-5xl font-semibold leading-14 mb-6 tracking-wider" data-animation="subtitle">
+                        <h2 class="text-4xl xl:text-5xl font-semibold leading-10 xl:leading-14 mb-6 tracking-wider" data-animation="subtitle">
                             Transforming Spaces Into
                             Timeless Masterpieces
                         </h2>
-                        <p class="mb-3 max-w-xl leading-7 text-[17px]" data-animation="para">For over two decades, JCR
+                        <p class="mb-3 max-w-xl leading-7 text-[17px] font-light" data-animation="para">For over two decades, JCR
                             Group has been a leader in transforming spaces with exceptional craftsmanship. Through JCR
                             Interio, we offer bespoke interior solutions that blend style and functionality. </p>
 
-                        <p class="mb-3 max-w-xl leading-7 text-[17px]" data-animation="para">We ensure seamless,
+                        <p class="mb-3 max-w-xl leading-7 text-[17px] font-light" data-animation="para">We ensure seamless,
                             high-quality execution across every project, making your vision a reality</p>
-                        <div class="ml-5" data-animation="list">
+                        <div class="ml-5 font-light" data-animation="list">
                             <ul class="list-disc">
                                 <li>Decades of Expertise</li>
                                 <li>Customized Solutions</li>
@@ -204,12 +204,12 @@
                         </div>
 
                     </div>
-                    <div class="lg:col-span-6">
+                    <div class="col-span-12 lg:col-span-6">
                         <div class="aspect-3/2 overflow-hidden">
                             <img src="./assets/jcr-group/images/kitchen.webp" alt="" class="">
                         </div>
                         <div>
-                            <p data-animation="para" class="leading-7 text-[17px]">JCR Marbles brings luxury to your
+                            <p data-animation="para" class="leading-7 text-[17px] font-light">JCR Marbles brings luxury to your
                                 home with exotic Italian and rare marbles, while JCR Homes provides complete turnkey
                                 execution to bring your dream home to life.</p>
                         </div>
@@ -218,14 +218,14 @@
             </div>
         </section>
         <section
-            class="w-full min-h-screen px-5 md:px-8 lg:px-10 xl:px-20 py-12 md:py-14 xl:py-20 2xl:py-24  border-t border-gray-300">
+            class="w-full xl:min-h-screen px-5 md:px-8 lg:px-10 xl:px-20 py-12 md:py-14 xl:py-20 2xl:py-24  border-t border-gray-300">
             <div class="maximum-width mx-auto">
-                <div class="flex justify-between items-end">
+                <div class="flex flex-col lg:flex-row justify-between xl:items-end">
                     <div>
                         <small class="flex uppercase font-bold mb-5" data-animation="title">JCR Interio</small>
-                        <h2 class="text-5xl font-semibold tracking-wider">Redefining <br> Interior Excellence</h2>
+                        <h2 class="text-4xl xl:text-5xl font-semibold tracking-wider">Redefining <br> Interior Excellence</h2>
                     </div>
-                    <p class="text-[17px] leading-7 max-w-xl">With a legacy of over 30 years, our expert team crafts
+                    <p class="hidden lg:blocktext-[17px] leading-7 max-w-xl font-light">With a legacy of over 30 years, our expert team crafts
                         spaces that seamlessly blend aesthetics, practicality, and top-tier craftsmanship, ensuring
                         every project stands out in its uniqueness and quality</p>
                 </div>
@@ -235,7 +235,7 @@
                             <!-- Slides -->
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-5/4">
+                                    <div class="overflow-hidden aspect-7/6 xl:aspect-5/4">
                                         <img src="./assets/jcr-group/images/kitchen.webp" alt=""
                                             class="w-full h-full object-cover">
                                     </div>
@@ -246,7 +246,7 @@
                             </div>
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-5/4">
+                                    <div class="overflow-hidden aspect-7/6 xl:aspect-5/4">
                                         <img src="./assets/jcr-group/images/wardrobe.webp" alt=""
                                             class="w-full h-full object-cover">
                                     </div>
@@ -257,7 +257,7 @@
                             </div>
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-5/4">
+                                    <div class="overflow-hidden aspect-7/6 xl:aspect-5/4">
                                         <img src="./assets/jcr-group/images/bar-unit.webp" alt=""
                                             class="w-full h-full object-cover">
                                     </div>
@@ -268,7 +268,7 @@
                             </div>
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-5/4">
+                                    <div class="overflow-hidden aspect-7/6 xl:aspect-5/4">
                                         <img src="./assets/jcr-group/images/tv-unit.webp" alt=""
                                             class="w-full h-full object-cover">
                                     </div>
@@ -279,7 +279,7 @@
                             </div>
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-5/4">
+                                    <div class="overflow-hidden aspect-7/6 xl:aspect-5/4">
                                         <img src="./assets/jcr-group/images/vanity.webp" alt=""
                                             class="w-full h-full object-fill">
                                     </div>
@@ -301,10 +301,10 @@
 
             <div data-horizontal="track">
                 <section data-panel="1"
-                    class=" min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 py-12 md:py-14 xl:py-20 2xl:py-24  border-t border-gray-300/30 bg-[#F3EEE7]">
+                    class=" xl:min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 py-12 md:py-14 xl:py-20 2xl:py-24  border-t border-gray-300/30 bg-[#F3EEE7]">
                     <div class="maximum-width mx-auto h-full">
-                        <div class="flex flex-col justify-center items-center text-center mt-28">
-                            <h2 class="text-9xl font-semibold tracking-wider oblique" style="font-style:oblique;"
+                        <div class="flex flex-col justify-center items-center text-center my-28 xl:mb-28">
+                            <h2 class="text-7xl xl:text-9xl font-semibold tracking-wider oblique" style="font-style:oblique;"
                                 data-animation="title">Distinctive Design Aesthetics</h2>
 
                         </div>
@@ -319,9 +319,9 @@
                             <div>
                                 <small class="flex uppercase font-bold mb-5" data-animation="subtitle">Why Choose
                                     Us</small>
-                                <h2 class="text-8xl font-semibold max-w-sm tracking-wider" data-animation="title">One
+                                <h2 class="text-4xl xl:text-8xl font-semibold max-w-sm tracking-wider" data-animation="title">One
                                     Integrated Ecosystem</h2>
-                                <div class="pl-40 mt-16">
+                                <div class="pl-20 xl:pl-40 mt-6 xl:mt-16">
                                     <p class="max-w-sm font-light" data-animation="para">A premier design and
                                         procurement conglomerate
                                         dedicated to
@@ -337,11 +337,11 @@
 
                                 </div>
                             </div>
-                            <div>
-                                <div class="flex items-center gap-6 ml-24 mb-16" data-animation="card">
+                            <div class="mt-12 lg:mt-0">
+                                <div class="flex items-center gap-6 xl:ml-24 mb-6 xl:mb-16" data-animation="card">
                                     <div
                                         class="w-40 h-40 border border-[#121212]/20 rounded-full flex justify-center items-center">
-                                        <div class="p-2 flex flex-col items-center  justify-center">
+                                        <div class="xl:p-2 flex flex-col items-center  justify-center">
                                             <img src="./assets/icons/design.png" alt="Design Icon"
                                                 class="w-full h-full opacity-70">
                                         </div>
@@ -353,7 +353,7 @@
                                             curated by JCR Marbles</p>
                                     </div>
                                 </div>
-                                <div class="flex items-center gap-6 mr-32 mb-16" data-animation="card">
+                                <div class="flex items-center gap-6 xl:mr-32 mb-6 xl:mb-16" data-animation="card">
                                     <div
                                         class="w-40 h-40 border border-[#121212]/20 rounded-full flex justify-center items-center">
                                         <div class="p-2">
@@ -368,7 +368,7 @@
                                             JCR Interio</p>
                                     </div>
                                 </div>
-                                <div class="flex items-center gap-6 ml-24" data-animation="card">
+                                <div class="flex items-center gap-6 xl:ml-24 mb-6 xl:mb-16" data-animation="card">
                                     <div
                                         class="w-40 h-40 border border-[#121212]/20 rounded-full flex justify-center items-center">
                                         <div class="p-2">
@@ -391,34 +391,34 @@
                     class=" min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 py-12 md:py-14 xl:py-20 2xl:px-24 border-t border-gray-300/30 bg-[#F3EEE7]">
                     <div class="maximum-width mx-auto">
                         <div>
-                            <span class="inline-flex uppercase font-bold mb-5" data-animation="title">Global
+                            <span class="flex uppercase font-bold mb-5" data-animation="title">Global
                                 Footprint</span>
-                            <h2 class="text-8xl font-semibold tracking-wider" data-animation="subtitle">Our Global
+                            <h2 class="text-5xl xl:text-8xl font-semibold max-w-sm xl:max-w-7xl tracking-wider" data-animation="subtitle">Our Global
                                 Footprint</h2>
                         </div>
-                        <div class="grid lg:grid-cols-2 mt-24">
+                        <div class="grid lg:grid-cols-2 mt-8 xl:mt-24">
                             <div>
-                                <div class="max-w-xl grid lg:grid-cols-2">
-                                    <div class="p-8" data-animation="card">
-                                        <span class="text-8xl mb-2"><span>150</span>+</span>
+                                <div class="max-w-xl grid grid-cols-2">
+                                    <div class="p-8 pl-0 xl:pl-8" data-animation="card">
+                                        <span class="text-6xl xl:text-8xl mb-2"><span>150</span>+</span>
                                         <h3 class="text-base font-light text-shadow-2xl">Projects Delivered</h3>
                                     </div>
-                                    <div class="p-8" data-animation="card">
-                                        <span class="text-8xl mb-2">300+</span>
+                                    <div class="p-8 pl-0 xl:pl-8" data-animation="card">
+                                        <span class="text-6xl xl:text-8xl mb-2">300+</span>
                                         <h3 class="text-base font-light text-shadow-2xl">Stone & Surface Varieties</h3>
                                     </div>
-                                    <div class="p-8" data-animation="card">
-                                        <span class="text-8xl mb-2 ">10+</span>
+                                    <div class="p-8 pl-0 xl:pl-8" data-animation="card">
+                                        <span class="text-6xl xl:text-8xl mb-2 ">10+</span>
                                         <h3 class="text-base font-light text-shadow-2xl">City Covered</h3>
                                     </div>
-                                    <div class="p-8" data-animation="card">
-                                        <span class="text-8xl mb-2">25+</span>
+                                    <div class="p-8 pl-0 xl:pl-8" data-animation="card">
+                                        <span class="text-6xl xl:text-8xl mb-2">25+</span>
                                         <h3 class="text-base font-light text-shadow-2xl">Years Industry Experience</h3>
                                     </div>
                                 </div>
                             </div>
                             <div class="flex justify-start" data-animation="img">
-                                <div class="overflow-hidden h-full w-full -translate-y-32">
+                                <div class="overflow-hidden h-full w-full xl:-translate-y-32">
                                     <img src="./assets/image/why.webp" alt="" class="w-full h-full object-fill">
                                 </div>
                             </div>
@@ -426,21 +426,21 @@
                     </div>
                 </section>
                 <section data-panel="4"
-                    class="min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 py-12 md:py-14 xl:py-20 2xl:py-24  border-t border-gray-300/30 bg-[#E0E3CC]">
+                    class="xl:min-h-screen px-5 md:px-8 lg:px-10 xl:px-16 py-12 md:py-14 xl:py-20 2xl:py-24  border-t border-gray-300/30 bg-[#E0E3CC]">
                     <div class="maximum-width mx-auto h-full">
                         <div class="flex flex-col justify-center items-center text-center">
-                            <h2 class="font-normal text-2xl mb-3" data-animation="title">Do you have an aesthetic in
+                            <h2 class="font-normal text-base xl:text-2xl mb-3" data-animation="title">Do you have an aesthetic in
                                 mind?</h2>
-                            <h3 class="text-8xl font-semibold tracking-wider mb-6" data-animation="subtitle">Let’s bring
+                            <h3 class="text-4xl xl:text-8xl font-semibold tracking-wider mb-6" data-animation="subtitle">Let’s bring
                                 the flow of living together.</h3>
-                            <p class=" text-2xl max-w-4xl" data-animation="subtitle">From the surfaces you touch to the
+                            <p class="text-base xl:text-2xl max-w-4xl font-light" data-animation="subtitle">From the surfaces you touch to the
                                 spaces you live in — JCR Group designs environments that feel cohesive, refined, and
                                 enduring.</p>
                             <div class="mt-12">
                                 <a href="" data-animation="cta-btn"
-                                    class="h-48 w-48 flex justify-center  gap-2 items-center rounded-full border border-[#121212]/20 overflow-hidden relative dir-button group">
+                                    class="h-28 w-28 xl:h-48 xl:w-48 flex justify-center  gap-2 items-center rounded-full border border-[#121212]/20 overflow-hidden relative dir-button group">
                                     <span class="btn-fill absolute inset-0 bg-white scale-0 rounded-full -z-10"></span>
-                                    <span class="relative z-10 group-hover:text-black transition-colors duration-300">
+                                    <span class="text-xs lg:text-base relative z-10 group-hover:text-black transition-colors duration-300">
                                         Connect <br>With Us
                                     </span><i
                                         class="fa-solid fa-arrow-right  -rotate-45 relative z-10 group-hover:text-black transition-colors duration-300"></i>
@@ -457,18 +457,18 @@
             class="w-full px-5 md:px-8 lg:px-10 xl:px-16 py-12 md:py-14 xl:py-20 2xl:py-24 bg-[#121212] border-t border-gray-300/30"
             data-gsap-section="icons">
             <div class="maxium-width mx-auto text-white/80">
-                <div class="text-center">
+                <div class="xl:text-center">
                     <small class="inline-flex uppercase font-bold mb-4 text-center" data-animation="title">JCR
                         Marbles</small>
-                    <h2 class="font-bold text-5xl mb-3" data-animation="anim-title">Elevating Spaces with Luxury</h2>
-                    <p class="max-w-4xl mx-auto text-base" data-animation="anim-subtitle">At JCR Marbles, we offer a
+                    <h2 class="font-bold text-4xl xl:text-5xl mb-3 max-w-sm" data-animation="anim-title">Elevating Spaces with Luxury</h2>
+                    <p class="hidden lg:blockmax-w-4xl mx-auto text-base" data-animation="anim-subtitle">At JCR Marbles, we offer a
                         curated selection of exotic Italian and rare marbles that bring timeless elegance and
                         sophistication to any space. With over 25 years of expertise, our marbles are carefully sourced
                         to enhance the beauty and value of your home or project, making every surface a statement of
                         luxury.</p>
                 </div>
 
-                <div class="grid lg:grid-cols-3 gap-4 lg:gap-8 mt-12">
+                <div class="grid lg:grid-cols-3 gap-8 mt-12">
                     <div>
                         <div>
                             <div class="aspect-4/4">
@@ -502,11 +502,11 @@
         <section
             class="w-full min-h-screen px-5 md:px-8 lg:px-10 xl:px-20 py-12 md:py-14 xl:py-20 2xl:py-24  border-t border-gray-300">
             <div class="maximum-width mx-auto">
-                <div class="flex justify-center items-center text-center">
+                <div class="flex xl:justify-center xl:items-center xl:text-center">
                     <div>
-                        <small class="inline-flex uppercase font-bold mb-5 text-center" data-animation="title">JCR
+                        <small class="inline-flex uppercase font-bold mb-5 xl:text-center" data-animation="title">JCR
                             Group</small>
-                        <h2 class="text-5xl font-semibold tracking-wider text-center">Group Manufacturing Site</h2>
+                        <h2 class="text-4xl xl:text-5xl font-semibold tracking-wider xl:text-center">Group Manufacturing Site</h2>
                     </div>
                 </div>
                 <div class="mt-16">
@@ -515,7 +515,7 @@
                             <!-- Slides -->
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-4/3">
+                                    <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/jcr-group-head.webp" alt=""
                                             class="w-full h-full object-cover">
                                     </div>
@@ -527,7 +527,7 @@
                             </div>
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-4/3">
+                                    <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/jcr-interio-factory.webp" alt=""
                                             class="w-full h-full object-cover">
                                     </div>
@@ -540,7 +540,7 @@
 
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-4/3">
+                                    <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/jcr-marble-rajasthan.webp" alt=""
                                             class="w-full h-full object-cover">
                                     </div>
@@ -552,7 +552,7 @@
                             </div>
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-4/3">
+                                    <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/jcr-marble-showroom.webp" alt=""
                                             class="w-full h-full object-cover">
                                     </div>
@@ -564,7 +564,7 @@
                             </div>
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-4/3">
+                                    <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/warhouse1.webp" alt=""
                                             class="w-full h-full object-fill">
                                     </div>
@@ -576,7 +576,7 @@
                             </div>
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-4/3">
+                                    <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/warhouse2.webp" alt=""
                                             class="w-full h-full object-fill">
                                     </div>
@@ -588,7 +588,7 @@
                             </div>
                             <div class="swiper-slide">
                                 <div>
-                                    <div class="overflow-hidden aspect-4/3">
+                                    <div class="overflow-hidden aspect-4/4 xl:aspect-4/3">
                                         <img src="./assets/jcr-group/sites/warhouse3.webp" alt=""
                                             class="w-full h-full object-fill">
                                     </div>
@@ -608,10 +608,10 @@
             class="w-full px-5 md:px-8 lg:px-10 xl:px-20 py-12 md:py-14 xl:py-20 2xl:py-24 border-t border-gray-300/30">
             <div class="maximum-width mx-auto">
                 <div class="flex justify-center items-center ">
-                    <h2 class="font-bold text-5xl mb-3" data-animation="anim-title">Our Management Team</h2>
+                    <h2 class="font-bold text-4xl xl:text-5xl mb-3" data-animation="anim-title">Our Management Team</h2>
                 </div>
                 <div class="mt-12 grid grid-cols-12 gap-10">
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div class="group">
                             <div class="aspect-3/3 rounded-full overflow-hidden bg-gray-300/30">
                                 <img src="./assets/jcr-group/logo/founder-icon.png" alt=""
@@ -623,7 +623,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div class="group">
                             <div class="aspect-3/3 rounded-full overflow-hidden bg-gray-300/30">
                                 <img src="./assets/jcr-group/logo/founder-icon.png" alt=""
@@ -635,7 +635,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div class="group">
                             <div class="aspect-3/3 rounded-full overflow-hidden bg-gray-300/30">
                                 <img src="./assets/jcr-group/logo/founder-icon.png" alt=""
@@ -647,7 +647,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div class="group">
                             <div class="aspect-3/3 rounded-full overflow-hidden bg-gray-300/30">
                                 <img src="./assets/jcr-group/logo/founder-icon.png" alt=""
@@ -659,7 +659,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div class="group">
                             <div class="aspect-3/3 rounded-full overflow-hidden bg-gray-300/30">
                                 <img src="./assets/jcr-group/logo/founder-icon.png" alt=""
@@ -671,7 +671,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div class="group">
                             <div class="aspect-3/3 rounded-full overflow-hidden bg-gray-300/30">
                                 <img src="./assets/jcr-group/logo/founder-icon.png" alt=""
@@ -683,7 +683,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div class="group">
                             <div class="aspect-3/3 rounded-full overflow-hidden bg-gray-300/30">
                                 <img src="./assets/jcr-group/logo/founder-icon.png" alt=""
@@ -704,24 +704,24 @@
             class="w-full px-5 md:px-8 lg:px-10 xl:px-20 py-12 md:py-14 xl:py-20 2xl:px-24 border-t border-gray-300/30"
             data-gsap-section="blogs">
             <div class="maximum-width mx-auto">
-                <div class="flex justify-between items-end">
-                    <h2 class="text-5xl font-bold uppercase" data-animation="title">Your One-Stop Solution for Dream
+                <div class="flex flex-col lg:flex-row justify-between xl:items-end">
+                    <h2 class="text-3xl xl:text-5xl font-bold uppercase" data-animation="title">Your One-Stop Solution for Dream
                         Spaces.</h2>
-                    <p class="max-w-lg" data-animation="subtitle">Our project showcases the true essence of JCR Group’s
+                    <p class="hidden lg:block max-w-lg" data-animation="subtitle">Our project showcases the true essence of JCR Group’s
                         expertise, offering a seamless experience from start to finish. From exquisite Italian flooring
                         to stunning interiors and complete turnkey solutions, we handle every detail with precision.
                         With JCR Group,</p>
                 </div>
-                <div class="grid lg:grid-cols-12 gap-1.5 mt-24">
-                    <div class="col-span-4">
+                <div class="grid grid-cols-12 gap-1.5 mt-8 xl:mt-24">
+                    <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
                                 <img src="./assets/jcr-group/images/project/7.jpg" alt=""
-                                    class="w-full h-full object-contain">
+                                    class="w-full h-full object-cover">
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-4">
+                    <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
                                 <img src="./assets/jcr-group/images/project/11.jpg" alt=""
@@ -729,7 +729,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-4">
+                    <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
                                 <img src="./assets/jcr-group/images/project/8.jpg" alt=""
@@ -737,7 +737,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4 lg:aspect-4/5">
                                 <img src="./assets/jcr-group/images/project/3.jpg" alt=""
@@ -746,7 +746,7 @@
 
                         </div>
                     </div>
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4 lg:aspect-4/5">
                                 <img src="./assets/jcr-group/images/project/4.jpg" alt=""
@@ -754,7 +754,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/5">
                                 <img src="./assets/jcr-group/images/project/5.jpg" alt=""
@@ -762,7 +762,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-3">
+                    <div class="col-span-6 lg:col-span-3">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/5">
                                 <img src="./assets/jcr-group/images/project/6.jpg" alt=""
@@ -770,7 +770,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-4">
+                    <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
                                 <img src="./assets/jcr-group/images/project/1.jpg" alt=""
@@ -778,7 +778,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-4">
+                    <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
                                 <img src="./assets/jcr-group/images/project/10.jpg" alt=""
@@ -786,7 +786,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-span-4">
+                    <div class="col-span-6 lg:col-span-4">
                         <div data-animation="blog-card">
                             <div class="overflow-hidden aspect-4/4  lg:aspect-4/3">
                                 <img src="./assets/jcr-group/images/project/3.jpg" alt=""
@@ -804,12 +804,12 @@
         <div class="absolute inset-0 bg-black/30">
             <div class="h-full w-full flex flex-col items-center justify-center text-center">
                 <small class="inline-flex uppercase font-bold mb-4 text-center text-white">GET IN TOUCH</small>
-                <h2 class="text-7xl font-semibold tracking-wider mb-6 max-w-5xl text-white drop-shadow-2xl">Let’s bring the flow of living together.</h2>
-                <div class="mt-12">
+                <h2 class="text-4xl xl:text-7xl font-semibold tracking-wider mb-6 max-w-5xl text-white drop-shadow-2xl">Let’s bring the flow of living together.</h2>
+                <div class="lg:mt-12">
                     <a href="" data-animation="cta-btn"
-                        class="h-48 w-48 flex justify-center  gap-2 items-center rounded-full border border-[#ffffff] text-white font-bold tracking-wider overflow-hidden relative dir-button group">
+                        class="h-28 w-28 lg:h-48 lg:w-48 flex justify-center  gap-2 items-center rounded-full border border-[#ffffff] text-white font-bold tracking-wider overflow-hidden relative dir-button group">
                         <span class="btn-fill absolute inset-0 bg-white scale-0 rounded-full -z-10"></span>
-                        <span class="drop-shadow-2xl relative z-10 group-hover:text-black transition-colors duration-300">
+                        <span class="text-xs lg:text-base drop-shadow-2xl relative z-10 group-hover:text-black transition-colors duration-300">
                             Connect <br>With Us
                         </span><i
                             class="fa-solid fa-arrow-right  -rotate-45 relative z-10 group-hover:text-black transition-colors duration-300"></i>
@@ -1159,6 +1159,11 @@
                 setupAnimations();
             })
         );
+        document.addEventListener("resize", () => {
+            document.fonts.ready.then(() => {
+                setupAnimations();
+            })
+        });
     </script>
 
 </body>
