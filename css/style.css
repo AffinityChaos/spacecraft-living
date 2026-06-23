@@ -495,9 +495,6 @@
   .max-w-5xl {
     max-width: var(--container-5xl);
   }
-  .max-w-full {
-    max-width: 100%;
-  }
   .max-w-lg {
     max-width: var(--container-lg);
   }
@@ -1118,9 +1115,19 @@
       margin-left: calc(var(--spacing) * 24);
     }
   }
+  .xl\:aspect-3\/4 {
+    @media (width >= 80rem) {
+      aspect-ratio: 3/4;
+    }
+  }
   .xl\:aspect-4\/3 {
     @media (width >= 80rem) {
       aspect-ratio: 4/3;
+    }
+  }
+  .xl\:aspect-4\/5 {
+    @media (width >= 80rem) {
+      aspect-ratio: 4/5;
     }
   }
   .xl\:aspect-5\/4 {
@@ -1141,11 +1148,6 @@
   .xl\:w-48 {
     @media (width >= 80rem) {
       width: calc(var(--spacing) * 48);
-    }
-  }
-  .xl\:max-w-5xl {
-    @media (width >= 80rem) {
-      max-width: var(--container-5xl);
     }
   }
   .xl\:max-w-7xl {
@@ -1356,6 +1358,9 @@
   transition-timing-function: linear !important;
 }
 .site-swiper .swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+.homes-swiper .swiper-wrapper {
   transition-timing-function: linear !important;
 }
 [data-horizontal="track"] {

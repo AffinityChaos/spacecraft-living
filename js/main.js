@@ -77,4 +77,31 @@ const siteSwiper = new Swiper('.site-swiper', {
     },
     grabCursor: true,
 });
+const homesSwiper = new Swiper('.homes-swiper', {
+    loop: true,
+    centeredSlides: true,
 
+    speed: 4000,
+    freeMode: true,
+    freeModeMomentum: false,
+
+    slidesPerView: 1.2,
+    spaceBetween: 24,
+    breakpoints: {
+        768: {
+            slidesPerView: 1,
+        },
+        1024: {
+            slidesPerView: 2,
+        },
+        1280: {
+            slidesPerView: 3.3,
+            spaceBetween: 30,
+        },
+    },
+    autoplay: {
+        delay: 0,
+        disableOnInteraction: false,
+    },
+    grabCursor: true,
+});
