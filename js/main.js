@@ -6,7 +6,8 @@ const header = document.querySelector('header');
 
 let isOpen = false;
 
-hamburgerBtn.addEventListener('click', () => {
+if (hamburgerBtn){
+    hamburgerBtn.addEventListener('click', () => {
     hamburgerBtn.classList.toggle('-rotate-90');
     hamburgerBtn.classList.toggle('menu-open');
 
@@ -21,6 +22,7 @@ hamburgerBtn.addEventListener('click', () => {
     console.log(isOpen);
     isOpen = !isOpen;
 });
+}
 
 const collectinSwiper = new Swiper('.collection-swiper', {
     loop: true,
